@@ -1,0 +1,23 @@
+MADENERP V2.0 DEMO KURULUM REHBERİ
+
+ZIP dosyasını bilgisayarınıza indiriniz.
+ZIP dosyasını herhangi bir klasöre çıkartınız.
+Klasör yapısının aşağıdaki gibi olduğundan emin olunuz:
+
+MadenERP_Demo_Paket
+│
+├── MadenERP_Demo.exe
+├── database
+│ └── maden.db
+└── license
+└── lisans.json
+
+MadenERP_Demo.exe dosyasını çalıştırınız.
+Program açılmazsa:
+Windows Defender izinlerini kontrol ediniz.
+Antivirüs programını kontrol ediniz.
+license klasörünün silinmediğinden emin olunuz.
+Demo sürümde maksimum 5 kayıt girilebilir.
+Tam sürüm için lisans gereklidir.
+
+İyi çalışmalar.
